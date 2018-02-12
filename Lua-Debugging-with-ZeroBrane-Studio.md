@@ -1,0 +1,1 @@
+Blueshift Engine supports Lua debugging using [ZeroBrane Studio](https://studio.zerobrane.com/).
