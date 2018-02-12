@@ -8,7 +8,7 @@ In order to debug Lua script files, you have to turn on debug flag by setting co
 lua_debug 1
 lua_debuggerServer localhost (or “127.0.0.1”)
 ```
-1. Open the game project by clicking `Project/Project Directory/Choose...` in ZeroBrane Studio.
+1. Open the game project folder by clicking `Project/Project Directory/Choose...` in ZeroBrane Studio.
 
 <img src="https://github.com/PolygonTek/BlueshiftEngine/wiki/images/ZeroBrane_Project_Project-Directory.png">
 
