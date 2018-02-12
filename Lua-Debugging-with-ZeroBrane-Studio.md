@@ -18,7 +18,7 @@ lua_debuggerServer localhost (or 127.0.0.1)
 
 3. Set the break point by clicking next to the line number at the appropriate location in the program to be debugged.
 
-Now you can debug Lua every time you start the game in the Editor.
+4. Now you can debug Lua every time you start the game in the Editor.
 
 > To debug directly in Blueshift Player, you must set the console variables in `Config/config.cfg`, not in the editor's console window.
 
