@@ -1,8 +1,8 @@
-Blueshift Engine supports Lua debugging using [ZeroBrane Studio](https://studio.zerobrane.com/).
+Blueshift Engine supports Lua script debugging using [ZeroBrane Studio](https://studio.zerobrane.com/).
 
 ## Local Debugging
 
-In order to debug Lua files, you have to turn on debug flag by setting console variables in the console window of the Blueshift Editor.
+In order to debug Lua script files, you have to turn on debug flag by setting console variables in the console window of the Blueshift Editor.
 
 ```
 lua_debug 1
@@ -16,7 +16,7 @@ lua_debuggerServer localhost (or 127.0.0.1)
 
 <img src="https://github.com/PolygonTek/BlueshiftEngine/wiki/images/ZeroBrane_Project_Start-Debugger-Server.png">
 
-3. Set the break point by clicking next to the line number at the appropriate location in the program to be debugged.
+3. Set the break point by clicking next to the line number at the appropriate location in the script to be debugged.
 
 4. Now you can debug Lua every time you start the game in the Editor.
 
