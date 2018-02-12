@@ -10,11 +10,11 @@ lua_debuggerServer localhost (or 127.0.0.1)
 ```
 1. Open the game project by clicking `Project/Project Directory/Choose...` in ZeroBrane Studio.
 
-<img width = "75%" src="https://github.com/PolygonTek/BlueshiftEngine/wiki/images/ZeroBrane_Project_Project-Directory.png">
+<img src="https://github.com/PolygonTek/BlueshiftEngine/wiki/images/ZeroBrane_Project_Project-Directory.png">
 
 2. And then start debugger server by clicking `Project/Start Debugger Server`.
 
-<img width = "75%" src="https://github.com/PolygonTek/BlueshiftEngine/wiki/images/ZeroBrane_Project_Start-Debugger-Server.png">
+<img src="https://github.com/PolygonTek/BlueshiftEngine/wiki/images/ZeroBrane_Project_Start-Debugger-Server.png">
 
 3. Set the break point by clicking next to the line number at the appropriate location in the program to be debugged.
 
