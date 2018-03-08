@@ -31,5 +31,5 @@ git clone --recursive https://github.com/PolygonTek/BlueshiftEngine.git
 
 ## Android
 
- * Run `Build/Build-Android.bat` or `Build/Build-Android.command` to build engine for iOS from the sources.
+ * Run `Build/Build-Android.bat` or `Build/Build-Android.command` to build engine for Android from the sources.
   
