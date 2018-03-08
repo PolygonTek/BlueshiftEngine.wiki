@@ -55,4 +55,4 @@ git clone --recursive https://github.com/PolygonTek/BlueshiftEngine.git
 ### Android
 
  * Run AndroidStudio
- * Open `Build/Android/Blueshift`
+ * Open a project folder located at `Build/Android/Blueshift`
