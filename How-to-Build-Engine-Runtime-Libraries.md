@@ -1,6 +1,6 @@
 You can build Blueshift Engine runtime libraries. But Blueshift Editor is **not** open source yet.
 
-**Please note**: Building from source code is intended for users who want to use/test new features or customize the C++ source code. For most users, we recommend the [binary releases](https://github.com/PolygonTek/BlueshiftEngine/releases).
+> **Note**: Building from source code is intended for users who want to use/test new features or customize the C++ source code. For most users, we recommend the [binary releases](https://github.com/PolygonTek/BlueshiftEngine/releases).
 
 ## Prerequisite
 
