@@ -5,9 +5,9 @@ You can build Blueshift Engine runtime libraries. But Blueshift Editor is **not*
 ## Prerequisite
 
 * [CMake](https://cmake.org/download/)
-* [MS Visual Studio 2017](https://www.visualstudio.com/downloads/) to build engine for Windows version
-* [Xcode](https://developer.apple.com/xcode/) to build engine for macOS or iOS version
-* [Android Studio](https://developer.android.com/studio/index.html) to build engine for Android version
+* [MS Visual Studio 2017](https://www.visualstudio.com/downloads/) to build engine for Windows
+* [Xcode](https://developer.apple.com/xcode/) to build engine for macOS or iOS
+* [Android Studio](https://developer.android.com/studio/index.html) to build engine for Android
 
 ## Clone the repository (for all platforms)
 
