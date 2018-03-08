@@ -17,19 +17,42 @@ Before we can build the engine, we need to clone the repository recursively.
 git clone --recursive https://github.com/PolygonTek/BlueshiftEngine.git
 ```
 
-## Windows (64 bit)
+## Build using build scripts
+
+### Windows (64 bit)
 
  * Run `Build\Build-Win64.bat` to build engine from the sources.
 
-## macOS
+### macOS
 
  * Run `Build/Build-macOS.command` to build engine for macOS from the sources.
 
-## iOS
+### iOS
 
  * Run `Build/Build-iOS.command` to build engine for iOS from the sources.
 
-## Android
+### Android
 
  * Run `Build/Build-Android.bat` or `Build/Build-Android.command` to build engine for Android from the sources.
   
+## Build using IDE
+
+### Windows (64 bit)
+
+ * Run `cmake-vs2017-Win64.bat` to generate vs2017 solution.
+ * Open `Build/msvc2017/Blueshift.sln`
+
+### macOS
+
+ * Run `cmake-macOS.command` to generate XCode project file.
+ * Open `Build/xcode-macOS/Blueshift.xcodeproj`
+
+### iOS
+
+ * Run `cmake-iOS.command` to generate XCode project file.
+ * Open `Build/xcode-iOS/Blueshift.xcodeproj`
+
+### Android
+
+ * Run AndroidStudio
+ * Open `Build/Android/Blueshift`
