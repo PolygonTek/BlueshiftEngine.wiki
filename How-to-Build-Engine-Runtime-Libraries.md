@@ -39,7 +39,7 @@ git clone --recursive https://github.com/PolygonTek/BlueshiftEngine.git
 
 ### Windows (64 bit)
 
- * Run `cmake-vs2017-Win64.bat` to generate vs2017 solution.
+ * Run `cmake-vs2017-Win64.bat` to generate Visual Studio 2017 solution.
  * Open `Build/msvc2017/Blueshift.sln`
 
 ### macOS
