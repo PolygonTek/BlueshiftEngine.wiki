@@ -1,3 +1,4 @@
 ## BlueshiftEngine Wiki
 
-[[Lua Debugging with ZeroBrane Studio]]
+* [[Lua Debugging with ZeroBrane Studio]]
+* [[How to Build Engine Runtime Libraries]]
