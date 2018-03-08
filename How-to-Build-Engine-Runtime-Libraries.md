@@ -55,4 +55,5 @@ git clone --recursive https://github.com/PolygonTek/BlueshiftEngine.git
 ### Android
 
  * Run Android Studio
+ * If you run Android Studio for the first time. Make sure to be installed CMake in `Configure/SDK Manager/SDK Tools`
  * Open a project folder located at `Build/Android/Blueshift`
