@@ -58,3 +58,9 @@ git clone --recursive https://github.com/PolygonTek/BlueshiftEngine.git
    <img src="https://github.com/PolygonTek/BlueshiftEngine/wiki/images/Android-Studio-Configure-SDK-Manager.png">
    <img src="https://github.com/PolygonTek/BlueshiftEngine/wiki/images/Android-Studio-Default-Settings-Android-SDK-SDK-Tools-CMake.png">   
  * Open a project folder located at `Build/Android/Blueshift`
+
+## When Android build failed
+
+* Check 'JAVA_HOME' environment variable set correctly (test typing `java -version` in the console)
+* Use shorter project path instead of deep path hierarchy
+
