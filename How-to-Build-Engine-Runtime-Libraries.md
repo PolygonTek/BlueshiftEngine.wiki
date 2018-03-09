@@ -39,7 +39,7 @@ git clone --recursive https://github.com/PolygonTek/BlueshiftEngine.git
 
 ### Android
 
- * Run `Build/Build-Android.bat` or `Build/Build-Android.command` to build engine for Android from the sources. ([JDK 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) Required)
+ * Run `Build/Build-Android.bat` or `Build/Build-Android.command` to build engine for Android from the sources. (~~[JDK 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) Required~~)
 
 ## Build using IDE
 
