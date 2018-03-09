@@ -1,0 +1,1 @@
+[Home](https://github.com/PolygonTek/BlueshiftEngine/wiki) | Copyright © 2017 - 2018 PolygonTek
