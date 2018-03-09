@@ -61,6 +61,6 @@ git clone --recursive https://github.com/PolygonTek/BlueshiftEngine.git
 
 ## When Android build failed
 
-* Check 'JAVA_HOME' environment variable set correctly (test typing `java -version` in the console)
+* Check `JAVA_HOME` environment variable set correctly (test typing `java -version` in the console)
 * Use shorter project path instead of deep path hierarchy
 
