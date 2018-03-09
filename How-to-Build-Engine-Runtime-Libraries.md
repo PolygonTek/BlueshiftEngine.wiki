@@ -2,6 +2,12 @@ You can build Blueshift Engine runtime libraries. But Blueshift Editor is **not*
 
 > **Note**: Building from source code is intended for users who want to use/test new features or customize the C++ source code. For most users, we recommend the [binary releases](https://github.com/PolygonTek/BlueshiftEngine/releases).
 
+**Jump to:** 
+
+- [Build using build scripts](Build-using-build-scripts)
+- [Build using IDE](Build-using-IDE)
+- [When Android build failed](When-Android-build-failed)
+
 ## Prerequisite
 
 * [CMake](https://cmake.org/download/)
@@ -34,6 +40,7 @@ git clone --recursive https://github.com/PolygonTek/BlueshiftEngine.git
 ### Android
 
  * Run `Build/Build-Android.bat` or `Build/Build-Android.command` to build engine for Android from the sources. ([JDK 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) Required)
+
 ## Build using IDE
 
 ### Windows (64 bit)
