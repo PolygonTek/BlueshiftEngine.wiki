@@ -27,7 +27,7 @@ git clone --recursive https://github.com/PolygonTek/BlueshiftEngine.git
 
 ### Windows (64 bit)
 
- * Run `Build\Build-Win64.bat` to build engine from the sources.
+ * Run `Build/Build-Win64.bat` to build engine from the sources.
 
 ### macOS
 
