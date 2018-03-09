@@ -6,7 +6,7 @@ You can build Blueshift Engine runtime libraries. But Blueshift Editor is **not*
 
 - [Build using build scripts](#build-using-build-scripts)
 - [Build using IDE](#build-using-ide)
-- [When Android build failed](#when-Android-build-failed)
+- [When Android build failed](#when-android-build-failed)
 
 ## Prerequisite
 
