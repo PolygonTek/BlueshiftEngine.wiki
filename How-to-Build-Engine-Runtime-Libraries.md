@@ -38,7 +38,10 @@ git clone --recursive https://github.com/PolygonTek/BlueshiftEngine.git
  * Run `Build/Build-iOS.command` to build engine for iOS from the sources.
 
 ### Android
-
+ 
+ * Set `JAVA_HOME` environment variable to "C:\Program Files (x86)\Java\jdk1.8.0_161"
+ * Set `ANDROID_HOME` environment variable to "%USERPROFILE%\AppData\Local\Android\Sdk"
+ * Make sure that NDK is installed in Configure/SDK Manager/SDK Tools 
  * Run `Build/Build-Android.bat` or `Build/Build-Android.command` to build engine for Android from the sources. (~~[JDK 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) Required~~)
 
 ## Build using IDE
@@ -65,6 +68,8 @@ git clone --recursive https://github.com/PolygonTek/BlueshiftEngine.git
    <img src="https://github.com/PolygonTek/BlueshiftEngine/wiki/images/Android-Studio-Configure-SDK-Manager.png">
    <img src="https://github.com/PolygonTek/BlueshiftEngine/wiki/images/Android-Studio-Default-Settings-Android-SDK-SDK-Tools-CMake.png">   
  * Open a project folder located at `Build/Android/Blueshift`
+   Select from View/Tool Windows/Build Variants menu
+   Build/Make Project
 
 ## When iOS/macOS build failed
 
